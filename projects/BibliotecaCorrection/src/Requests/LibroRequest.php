@@ -109,7 +109,6 @@ class LibroRequest
         //  */
         if (!empty($this->file['tmp_name'])) {
 
-
             $finfo = new finfo(FILEINFO_MIME_TYPE);
             $mime = $finfo->file($this->file['tmp_name']);
 

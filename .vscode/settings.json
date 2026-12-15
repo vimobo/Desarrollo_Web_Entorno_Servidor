@@ -40,5 +40,22 @@
             "folderPath": "Desarrollo_Web_Entorno_Servidor\\projects\\docker-php\\projects\\ud5\\videojuegos_equipolimon\\",
             "color": "foldercolorizer.color_d78700"
         }
+    ],
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "tienda",
+            "database": "tienda",
+            "username": "root",
+            "askForPassword": true
+        }
     ]
 }

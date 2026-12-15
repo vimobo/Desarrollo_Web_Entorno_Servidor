@@ -4,3 +4,4 @@
 {"titulo":"titulo","autor":"autor","genero":"novela","anio":0,"paginas":0,"portada":"no_es_imagen.txt"}
 {"titulo":"titulo","autor":"autor","genero":"novela","anio":0,"paginas":0,"portada":"no_es_imagen.txt"}{"titulo":"asdasd","autor":"asdasd","genero":"novela","anio":0,"paginas":0,"portada":"no_es_imagen.txt"}
 {"titulo":"ssaasd","autor":"asdasda","genero":"novela","anio":1213,"paginas":123,"portada":"6b083610ef600.jpg"}
+{"titulo":"basjdbsa","autor":"sjdbjhdb","genero":"novela","anio":10,"paginas":213,"portada":"6b093efa92c10.jpg"}
