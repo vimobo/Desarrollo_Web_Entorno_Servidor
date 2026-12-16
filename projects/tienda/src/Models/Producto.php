@@ -7,12 +7,12 @@ final class Producto
         public ?int $id,
         public int $categoriaId,
         public string $nombre,
-        public string $descripcion,
+        public ?string $descripcion,
 
         // TODO: descripcion (puede ser NULL)
         // TODO: precio (¡un DECIMAL llega como string!)
         public string $precio,
-        public ?string $precioOferta = null,
+        public ?string $precioOferta,
         public int $stock,
         // TODO: precioOferta (puede ser NULL)
         // TODO: stock
