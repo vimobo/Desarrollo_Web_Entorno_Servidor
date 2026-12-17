@@ -1,7 +1,8 @@
 <?php
 declare(strict_types=1);
-namespace Core;
+namespace App\Core;
 
+use Dotenv\Dotenv;
 use InvalidArgumentException;
 use PDO;
 use PDOException;
@@ -14,13 +15,22 @@ final class DataBase
     private ?PDOStatement $stmt = null;
     private static ?DataBase $instance = null;
 
+    private readonly string $host;
+    private readonly string $user;
+    private readonly string $password;
+    private readonly string $db;
+    private readonly string $charset;
+
     private function __construct(
-        private readonly string $host = DB_HOST,
-        private readonly string $user = DB_USER,
-        private readonly string $password = DB_PASSWORD,
-        private readonly string $db = DB_DATABASE,
-        private readonly string $charset = DB_CHARSET,
+
     ) {
+
+        $this->host = $_ENV["DB_HOST"];
+        $this->user = $_ENV["DB_USER"];
+        $this->password = $_ENV["DB_PASSWORD"];
+        $this->db = $_ENV["DB_DATABASE"];
+        $this->charset = $_ENV["DB_CHARSET"];
+        
         $this->connection = $this->connect();
     }
 

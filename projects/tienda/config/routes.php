@@ -1,9 +1,10 @@
 <?php
 /** LISTA BLANCA DE RUTAS: solo las URLs registradas aquí son accesibles */
 
-use Controllers\LibroController;
-use Core\Pages;
-use Core\Router;
+use App\Controllers\LibroController;
+use App\Controllers\ProductoController;
+use App\Core\Pages;
+use App\Core\Router;
 
 // Raíz: comprobación del entorno (ya hecho, no forma parte del examen)
 Router::add('get', '/', function () {
@@ -16,6 +17,7 @@ Router::add('get', '/', function () {
     exit;
 });*/
 
-Router::add('get',  'libros/nuevo', [LibroController::class, 'create']);
-Router::add('post', 'libros',       [LibroController::class, 'store']);
-Router::add('get',  'libros',       [LibroController::class, 'index']);
+Router::add('get',  '/', [ProductoController::class, 'create']);
+//Router::add('post', 'libros',       [LibroController::class, 'store']);
+//Router::add('get',  'libros',       [LibroController::class, 'index']);
+//

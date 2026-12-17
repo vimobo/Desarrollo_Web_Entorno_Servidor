@@ -1,31 +1,39 @@
 <?php
 
-declare(strict_types = 1);
+/** ARCHIVO DE ARRANQUE */
+declare(strict_types=1);
 
-// ----------------------------------------------------------
-// SET CODE UP
-// ----------------------------------------------------------
+use App\Core\Pages;
+use App\Core\Router;
+use Dotenv\Dotenv;
 
-define('BASE_PATH', __DIR__ . '/../');
+// Ruta absoluta a la raíz del proyecto (Tienda/)
+define('BASE_PATH', dirname(__DIR__));
 
+// Autoload de Composer: clases del proyecto y helpers.php
+require BASE_PATH . '/vendor/autoload.php';
 
-require_once BASE_PATH . '/autoloader.php';
-require_once BASE_PATH . '/config/config.php';
-require_once BASE_PATH . 'src/Core/helpers.php';
-require_once BASE_PATH . '/config/routes.php';
-require BASE_PATH . '/config/database.php'; // nuevo
+// Sesiones para el carrito y control de roles
 
-require BASE_PATH . 'pruebas/databaseConnection.php';
+session_start();
 
-/*
-use Core\Router;
+// Configuración
+require BASE_PATH . '/config/config.php';
+require BASE_PATH . '/config/routes.php';
 
+//cargamos los secretos
+$dotenv = Dotenv::createImmutable(BASE_PATH);
+$dotenv->load();
+
+// Manejador global de excepciones no capturadas
+set_exception_handler(function (Throwable $e): void {
+    error_log((string) $e);
+    if (!headers_sent()) {
+        http_response_code(500);
+    }
+    new Pages()->render('error/error500');
+});
+
+// Evalúa la URL y ejecuta el controlador asociado
 Router::dispatch();
 
-
-set_exception_handler(function (Throwable $e): void {
-    error_log((string) $e); // el detalle, solo al log
-    http_response_code(500);
-    //new Core\Pages()->render('error/error500'); // el usuario ve un mensaje genérico
-});
-*/

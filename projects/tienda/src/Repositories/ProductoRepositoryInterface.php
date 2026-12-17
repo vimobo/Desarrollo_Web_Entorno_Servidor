@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
-namespace Repositories;
-use Models\Producto;
+namespace App\Repositories;
+use App\Models\Producto;
 interface ProductoRepositoryInterface
 {
     /** @return Producto[] */

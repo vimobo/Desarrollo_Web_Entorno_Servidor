@@ -1,3 +1,7 @@
 projects/docker-php/projects/ud5/videojuegos_equipolimon
 
 projects/tienda/config/database.php
+
+projects/tienda/vendor/
+projects/tienda/.env
+projects/tienda/var/

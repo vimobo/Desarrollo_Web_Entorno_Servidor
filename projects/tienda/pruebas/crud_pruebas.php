@@ -2,12 +2,12 @@
 declare(strict_types=1);
 
 define('BASE_PATH', dirname(__DIR__));
-require BASE_PATH . '/autoloader.php';
+require BASE_PATH . '/vendor/autoload.php';
 require BASE_PATH . '/config/database.php';
 
-use Core\DataBase;
-use Models\Producto;
-use Repositories\ProductoRepository;
+use App\Core\DataBase;
+use App\Models\Producto;
+use App\Repositories\ProductoRepository;
 
 // ---------------- Paso 1: el modelo Producto ----------------
 $p = new Producto(null, 1, 'Prueba', null, '10.00', '8.50', 3);

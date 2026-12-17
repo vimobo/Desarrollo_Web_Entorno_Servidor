@@ -1,8 +1,8 @@
 <?php
 
-namespace Controllers;
+namespace App\Controllers;
 
-use Core\Pages;
+use App\Core\Pages;
 
 // ----------------------------------------------------------
 // CLASSES

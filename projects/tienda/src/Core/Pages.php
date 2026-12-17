@@ -2,7 +2,7 @@
 
 declare(strict_types = 1);
 
-namespace Core;
+namespace App\Core;
 
 // ----------------------------------------------------------
 // CLASSES
@@ -14,7 +14,7 @@ class Pages
     // CONSTANTS
     // ----------------------------------------------------------
 
-    private const string VIEWS_DIR = __DIR__ . '../../../Views/';
+    private const string VIEWS_DIR = __DIR__ . '/../../Views/';
 
     // ----------------------------------------------------------
     // METHODS

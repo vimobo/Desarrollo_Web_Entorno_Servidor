@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
-namespace Repositories;
-use Core\DataBase;
-use Models\Producto;
+namespace App\Repositories;
+use App\Core\DataBase;
+use App\Models\Producto;
 final class ProductoRepository implements ProductoRepositoryInterface
 {
     private const COLUMNAS = 'id, categoria_id, nombre, descripcion, precio, precio_oferta, stock, activo, imagen';
